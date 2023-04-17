@@ -1,0 +1,7 @@
+## SNUFF
+
+AS KILLER:
+
+AS KILLED:
+
+GENERAL:
