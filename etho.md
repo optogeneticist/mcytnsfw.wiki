@@ -11,6 +11,6 @@ he's a little complicated...
 
 SHIP WITH: bdubs, joel, cleo
 
-- tops bdubs. slightly dominant but really there's no major d/s dynamic. (with particular exceptions...)
+- tops bdubs. slightly dominant, but really, there's no major d/s dynamic. (with particular exceptions...)
 - in a lighthearted power-struggle kinda situation with joel. they switch.
 - submissive switch for cleo
