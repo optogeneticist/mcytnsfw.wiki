@@ -12,4 +12,4 @@ kinks i label "extreme" are under read-mores, more or less. those kinks include:
 - piss
 - snuff, gore, cannibalism
 
-everyone has snuff headcanons because i'm insane.
+everyone has snuff headcanons because i'm insane and it's kind of just part of the universe to me.
